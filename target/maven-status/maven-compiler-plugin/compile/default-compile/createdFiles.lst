@@ -1,0 +1,4 @@
+sencillo\demo\controller\SaludoController.class
+sencillo\demo\model\Saludo.class
+sencillo\demo\service\SaludoService.class
+sencillo\demo\DemoApplication.class
